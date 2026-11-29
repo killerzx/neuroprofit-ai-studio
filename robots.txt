@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://killerzx.github.io/neuroprofit-ai-studio/sitemap.xml

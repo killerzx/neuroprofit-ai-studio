@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroProfit AI Studio — desktop video studio for short-form creators</title>
+<meta name="description" content="NeuroProfit AI Studio is a macOS desktop application that turns a topic into a finished vertical video and uploads it to your own TikTok drafts for manual confirmation.">
+<link rel="canonical" href="https://killerzx.github.io/neuroprofit-ai-studio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NeuroProfit AI Studio">
+<meta property="og:description" content="A macOS desktop studio for producing short-form videos locally and uploading them to your TikTok drafts.">
+<meta property="og:image" content="https://killerzx.github.io/neuroprofit-ai-studio/assets/logo-1024.png">
+<link rel="icon" href="assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/icon-192.png" alt="NeuroProfit AI Studio logo" width="34" height="34">
+      <span>NeuroProfit AI Studio<small>Desktop video studio</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">macOS desktop application</span>
+        <h1>From an idea to a finished vertical video, on your own machine.</h1>
+        <p class="lead">NeuroProfit AI Studio is a desktop studio for short-form video. It writes the script, records the voice-over, edits the clip and prepares the cover — then uploads the result to your TikTok drafts, where you review and publish it yourself.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="support.html">Get access</a>
+          <a class="btn btn-ghost" href="#tiktok">How the TikTok integration works</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/logo-1024.png" alt="NeuroProfit AI Studio app icon" width="330" height="330">
+      </div>
+    </div>
+  </div>
+
+  <section id="what">
+    <div class="wrap">
+      <h2>What the app does</h2>
+      <p class="section-intro">One workspace for the whole production cycle of a 9:16 video, from the first line of the script to the publishing queue. Rendering, speech synthesis and editing run locally on the Mac; no media is sent to a third-party rendering service.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="num">1</span>
+          <h3>Script and fact-check</h3>
+          <p>A topic becomes a structured script with a hook, body and call to action. Claims that cannot be supported are flagged before recording.</p>
+        </div>
+        <div class="card">
+          <span class="num">2</span>
+          <h3>Voice-over</h3>
+          <p>Offline text-to-speech with selectable voices, rendered on the local CPU and timed to the scenes of the script.</p>
+        </div>
+        <div class="card">
+          <span class="num">3</span>
+          <h3>Edit, subtitles, cover</h3>
+          <p>Vertical 1080×1920 composition, burned-in subtitles, title card and cover frame, exported as an H.264 MP4.</p>
+        </div>
+        <div class="card">
+          <span class="num">4</span>
+          <h3>Quality check</h3>
+          <p>Resolution, aspect ratio, duration, loudness and AI-content labelling are verified before a video is allowed into the queue.</p>
+        </div>
+        <div class="card">
+          <span class="num">5</span>
+          <h3>Publishing queue</h3>
+          <p>Finished videos wait in a queue with their title, description and hashtags. Nothing leaves the machine until you approve it.</p>
+        </div>
+        <div class="card">
+          <span class="num">6</span>
+          <h3>Account connections</h3>
+          <p>Platform accounts are connected through the official authorisation flows. Credentials stay in the macOS Keychain on your Mac.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tiktok">
+    <div class="wrap">
+      <h2>TikTok integration</h2>
+      <p class="section-intro">The studio uses TikTok Login Kit and the Content Posting API. Login Kit identifies the creator whose account is being used; the Content Posting API uploads the finished video into that creator's TikTok drafts.</p>
+      <div class="split">
+        <div>
+          <ul class="checks">
+            <li><strong>Sign in with TikTok.</strong> Authorisation opens in your browser on tiktok.com, with the scopes <code>user.info.basic</code> and <code>video.upload</code>. The app never asks for your TikTok password.</li>
+            <li><strong>Upload to drafts, not to the feed.</strong> The video is sent to the creator's TikTok inbox as a draft. TikTok notifies you, you open the draft in the TikTok app, review the edit, add sounds or effects, and publish it yourself.</li>
+            <li><strong>Nothing is published automatically.</strong> The studio has no scheduler that posts to TikTok on your behalf and does not use Direct Post.</li>
+            <li><strong>Tokens stay on your Mac.</strong> The access and refresh tokens are stored in the macOS Keychain on the machine where the app runs, and are never uploaded to us.</li>
+          </ul>
+        </div>
+        <div class="notice">
+          <p style="margin-top:0"><strong>Why drafts?</strong></p>
+          <p style="margin-bottom:0">Uploading to drafts keeps the creator in control of the final post: privacy level, cover, sounds, mentions and the decision to publish are all chosen inside the TikTok app, where TikTok's own interfaces and rules apply. The studio is a production tool, not an auto-poster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How a session looks</h2>
+      <p class="section-intro">The app runs as a normal macOS window with five sections: production, library, schedule, publishing and connected accounts.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>1. Produce</h3>
+          <p>Type a topic, choose a niche and a voice, and start rendering. Progress and logs are shown in the same window.</p>
+        </div>
+        <div class="card">
+          <h3>2. Review</h3>
+          <p>Preview the MP4, the cover and the description, then move the video into the queue or send it back for changes.</p>
+        </div>
+        <div class="card">
+          <h3>3. Hand over to TikTok</h3>
+          <p>Connect your account once, then send any approved video to your TikTok drafts with a single action and finish the post in the TikTok app.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="requirements">
+    <div class="wrap split">
+      <div>
+        <h2>Requirements</h2>
+        <ul class="checks">
+          <li><strong>macOS 14 or later</strong> on Apple silicon.</li>
+          <li><strong>8 GB RAM</strong> and about 2 GB of free disk space for the working library.</li>
+          <li><strong>No account on our side.</strong> The app runs locally; there is no cloud dashboard and no subscription to sign in to.</li>
+          <li><strong>Your own TikTok account</strong> in a country where TikTok is available, with permission to post to the account you connect.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Availability</h2>
+        <p class="section-intro" style="margin-bottom:18px">NeuroProfit AI Studio is distributed directly to creators as a signed desktop build. It is not sold through an app store and is not a hosted service.</p>
+        <div class="notice">
+          <p style="margin:0">To request access or ask a question about the TikTok integration, write to <a href="mailto:viperbg2@mail.ru">viperbg2@mail.ru</a> or use the <a href="support.html">support page</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:var(--text)">NeuroProfit AI Studio</strong><br>
+        Desktop video studio for macOS.<br>
+        Support: <a href="mailto:viperbg2@mail.ru">viperbg2@mail.ru</a>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+    <p class="fine">© 2026 NeuroProfit AI Studio. TikTok and the TikTok logo are trademarks of TikTok Ltd. NeuroProfit AI Studio is an independent application and is not affiliated with, endorsed by or sponsored by TikTok. This website does not use cookies, analytics or advertising trackers.</p>
+  </div>
+</footer>
+
+</body>
+</html>
