@@ -10,4 +10,4 @@ Service, Privacy Policy and support contacts.
 
 Served as a GitHub Pages project site from the repository root.
 
-Contact: viperbg2@mail.ru
+Contact: predator_217@proton.me
